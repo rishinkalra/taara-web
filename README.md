@@ -12,9 +12,9 @@ Served by GitHub Pages from `docs/`. Plain HTML and CSS, no build step.
 
 ## When Taara reaches the stores
 
-The site says "Coming soon" and shows no store buttons. On release day, replace the `.soon` line in the hero and the
-"Coming soon." block at the bottom of `docs/index.html` with the App Store and Google Play links, and update the
-"Test versions" section of the privacy page if needed. Do not use the word "free" in anything that mirrors a store
+Taara is on the App Store since 16 December 2026; the hero and the closing block of `docs/index.html` carry the App Store
+button. When Android reaches Google Play, add a Google Play button next to each App Store button, change the two
+"Android ... comes to Google Play" lines, and update the "Test versions" section of the privacy page if needed. Do not use the word "free" in anything that mirrors a store
 name, subtitle or screenshot.
 
 The site is in English only. Add Hindi after the app's Hindi text has had a native review.
